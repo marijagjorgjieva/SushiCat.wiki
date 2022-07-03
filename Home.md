@@ -4,9 +4,9 @@
  - [Cat](https://github.com/marijagjorgjieva/SushiCat/wiki/Cat)
  - [EvilBlob](https://github.com/marijagjorgjieva/SushiCat/wiki/EvilBlob)
  - [GameInfo](https://github.com/marijagjorgjieva/SushiCat/wiki/GameInfo)
- - Maze
- - Player
- - Sushi<br/><br/>
+ - [Maze](https://github.com/marijagjorgjieva/SushiCat/wiki/Maze)
+ - [Player](https://github.com/marijagjorgjieva/SushiCat/wiki/Player)
+ - [Sushi](https://github.com/marijagjorgjieva/SushiCat/wiki/Sushi)<br/><br/>
 **Корисничкиот интерфејс и дизајн е имплементиран преку форми, чиишто функционалности се содржат во класите:**
  - GameMenu
  - GameScreen
