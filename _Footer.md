@@ -1,2 +1,2 @@
 
-<img src="https://user-images.githubusercontent.com/82838042/177052296-0b90e46b-1859-4222-9386-d6936a976aff.gif" alt="Customize" width="200"/> <br /><br/>
+<img src="https://user-images.githubusercontent.com/82838042/177052296-0b90e46b-1859-4222-9386-d6936a976aff.gif" alt="Customize" align="left" width="200"/> <br /><br/>
