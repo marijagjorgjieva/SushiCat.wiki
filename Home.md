@@ -2,8 +2,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Изработена е за проектна задача по предметот **Визуелно Програмирање** на „Факултетот за информатички науки и компјутерско инженерство“ во **Windows Forms** за **.NET Framework 4.7.2**.<br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Главните функционалности на играта се содржат во следниве класи:**
  - [Cat](https://github.com/marijagjorgjieva/SushiCat/wiki/Cat)
- - EvilBlob
- - GameInfo
+ - [EvilBlob](https://github.com/marijagjorgjieva/SushiCat/wiki/EvilBlob)
+ - [GameInfo](https://github.com/marijagjorgjieva/SushiCat/wiki/GameInfo)
  - Maze
  - Player
  - Sushi<br/><br/>
