@@ -12,6 +12,14 @@
         public int yCoordinate { set; get; } = 0;
         public int currentDirection { set; get; } = 0;
         private GameScreen gameScreen;
+
+        public Cat(GameScreen gameScreen)
+        {
+            timer.Interval = 100;
+            timer.Enabled = true;
+            timer.Tick += new EventHandler(TimerTick);
+            this.gameScreen = gameScreen;
+        }
 ```
 ## Методи
 ### `SetImage`
