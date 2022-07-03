@@ -7,7 +7,7 @@
  - [Maze](https://github.com/marijagjorgjieva/SushiCat/wiki/Maze)
  - [Player](https://github.com/marijagjorgjieva/SushiCat/wiki/Player)
  - [Sushi](https://github.com/marijagjorgjieva/SushiCat/wiki/Sushi)<br/><br/>
-**Корисничкиот интерфејс и дизајн е имплементиран преку форми, чиишто функционалности се содржат во класите:**
+**Корисничкиот интерфејс и дизајн е имплементиран преку [форми](https://github.com/marijagjorgjieva/SushiCat/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B8), чиишто функционалности се содржат во класите:**
  - GameMenu
  - GameScreen
  - WinnerScreen
